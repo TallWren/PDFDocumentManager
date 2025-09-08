@@ -1,0 +1,199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{C959FCE1-7AAF-5E5E-596D-D89DAE2752C3}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>Assets</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_5_2;UNITY_5_5;UNITY_5;UNITY_64;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_DUCK_TYPING;ENABLE_GENERICS;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_SPRITERENDERER_FLIPPING;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_RAKNET;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_WEBCAM;ENABLE_WWW;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_HUB;ENABLE_CLOUD_PROJECT_ID;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_METRICS;ENABLE_EDITOR_METRICS_CACHING;INCLUDE_DYNAMIC_GI;INCLUDE_GI;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;INCLUDE_PUBNUB;ENABLE_PLAYMODE_TESTS_RUNNER;ENABLE_SCRIPTING_NEW_CSHARP_COMPILER;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_SUBSTANCE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITYWEBREQUEST;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_EVENT_QUEUE;ENABLE_CLUSTERINPUT;ENABLE_VIDEO;ENABLE_VR;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;UNITY_TEAM_LICENSE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.XML" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="UnityEngine">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/Managed/UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/Managed/UnityEditor.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Action\IPDFDeviceActionHandler.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Action\PDFAction.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Action\PDFActionHandlerHelper.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Action\PDFDest.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Action\PDFLink.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\IPDFDevice.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\PDFAsset.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\PDFBookmark.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\PDFDocument.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\PDFLibrary.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\PDFPage.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\PDFViewer.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Rendering\IPDFColoredRectListProvider.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Rendering\PDFColoredRect.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Rendering\PDFRenderer.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Text\PDFProgressiveSearch.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Text\PDFSearchHandle.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Text\PDFSearchResult.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\Text\PDFTextPage.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\WebGL\IPDFJS_Promise.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\WebGL\PDFJS_Library.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\API\WebGL\PDFJS_Promise.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Examples\Assets\API_Usage.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Examples\Assets\PDFBytesSupplierExample.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Examples\Assets\PDFDocumentRenderToTextureExample.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Examples\Assets\PDFViewer_API_Usage.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Examples\Assets\WebGL_API_Usage.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\PDFBitmap.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\PDFInternalUtils.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFBookmarkListItem.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFBookmarksViewer.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFPageRange.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFPageTextureHolder.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFSearchPanel.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFThumbnailItem.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFThumbnailsViewer.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerBuilder.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerDefaultActionHandler.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerInternal.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerLeftPanel.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerLeftPanelScrollbar.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerPage.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\Viewer\PDFViewerSearchButton.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\WebGL\PDFJS_PromiseCoroutine.cs" />
+     <Compile Include="Assets\Paroxe\PDFRenderer\Internal\Scripts\WebGL\PDFJS_WebGLCanvas.cs" />
+     <Compile Include="Assets\Scripts\AppController.cs" />
+     <Compile Include="Assets\Scripts\CompareViewer.cs" />
+     <Compile Include="Assets\Scripts\Document.cs" />
+     <Compile Include="Assets\Scripts\DocumentDropdown.cs" />
+     <Compile Include="Assets\Scripts\DoubleClick.cs" />
+     <Compile Include="Assets\Scripts\Folder.cs" />
+     <Compile Include="Assets\Scripts\FolderSave.cs" />
+     <Compile Include="Assets\Scripts\ImageViewer.cs" />
+     <Compile Include="Assets\Scripts\Network.cs" />
+     <Compile Include="Assets\Scripts\Page.cs" />
+     <Compile Include="Assets\Scripts\PageDropdown.cs" />
+     <Compile Include="Assets\Scripts\PageView.cs" />
+     <Compile Include="Assets\Scripts\ProgressBar.cs" />
+     <Compile Include="Assets\Scripts\RightClick.cs" />
+     <Compile Include="Assets\Scripts\ScrollWheel.cs" />
+     <Compile Include="Assets\Scripts\SelectionManager.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\$Customizer\Scripts\SimplePDF.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\AssemblyInfo.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\IPdfDestination.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\IWritable.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\circleElement.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\imageElement.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\lineElement.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\paragraphElement.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\paragraphLine.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfBadColumnIndexException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfBookmarkNode.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfBufferErrorException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfColor.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationFactory.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationFit.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationFitH.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationFitR.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationFitV.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationType.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDestinationXYZ.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfDocument.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfElement.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfFont.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfHeader.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfImageIOException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfImageNotFoundException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfIncorrectColumnException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfIncorrectParagraghException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfIncorrectRowException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfInfo.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfLineStyle.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfOutlines.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfPage.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfPageMarker.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfPageTree.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfPersistentPage.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfTable.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfTableColumn.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfTableHeader.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfTableRow.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfTableRowStyle.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfTrailer.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\pdfWritingErrorException.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\predefindeLineStyle.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\predefinedAlignment.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\predefinedColor.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\predefinedFont.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\predefinedMarkerStyle.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\rectangleElement.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\textAdapter.cs" />
+     <Compile Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\textElement.cs" />
+     <Compile Include="Assets\Scripts\UIMain.cs" />
+     <Compile Include="Assets\Scripts\UndoController.cs" />
+     <None Include="Assets\StreamingAssets\testpdfXML.xml" />
+     <None Include="Assets\Materials\AdditiveStencil.shader" />
+     <None Include="Assets\Paroxe\PDFRenderer\WebGL Support Guide.txt" />
+     <None Include="Assets\Paroxe\PDFRenderer\OnlineDocumentation.txt" />
+     <None Include="Assets\Paroxe\PDFRenderer\Unity 4.6 Installation Guide.txt" />
+     <None Include="Assets\Scripts\SimplePDF\plugins\sharpPDF Plugins\sharpPDF.xml" />
+     <None Include="Assets\Paroxe\PDFRenderer\Plugins\PDFRendererNotice.txt" />
+ <Reference Include="UnityEngine.UI">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Networking">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.PlaymodeTestsRunner">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/UnityExtensions/Unity/PlaymodeTestsRunner/UnityEngine.PlaymodeTestsRunner.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Analytics">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/UnityExtensions/Unity/UnityAnalytics/UnityEngine.Analytics.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.HoloLens">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/UnityExtensions/Unity/UnityHoloLens/RuntimeEditor/UnityEngine.HoloLens.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VR">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/5.5.2f1/Editor/Data/UnityExtensions/Unity/UnityVR/RuntimeEditor/UnityEngine.VR.dll</HintPath>
+ </Reference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  
+</Project>

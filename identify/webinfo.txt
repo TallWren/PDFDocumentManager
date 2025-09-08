@@ -1,0 +1,48 @@
+The URL will be something like: http://nero/cgi-bin/something.cgi
+If you are sending user, password, action, and file id to the web server, a POST request to the URL would look like: http://nero/cgi-bin/something.cgi?user=TestUser&password=abc123&action=done&file=dXrTZ63JVIbkiQxghdy9%2FQ%3D%3D (Your library will probably do this for you)
+Currently there is no login step; the server expects a user and password to be put in all interactions with it. This is not the standard way to do this. If it is a problem for you, I can look in to doing cookies right and making a proper login.
+The web server sends back errors as HTTP status codes with short error pages, but both of our HTTP libraries will report the same error codes for normal internet reasons. Be careful of that.
+
+General errors for all actions:
+	Status	Explanation
+	400	No action requested
+	401	No login info supplied
+	403	Incorrect login info
+	405	Unknown action
+	500	Server bug, XML related
+	502	Server bug, database related
+	504	Server is down
+
+Request another file to work on: POST request to web server with user, password, and action=new
+	200	Success. Web server is sending xml.
+	429	You are already working on too many files. (Close one of your others and try again)
+	503	There are no more files to work on.
+	
+Submit a file: Upload the file to web server with user, password, file, action=done, and xml=??? (Sorry, I don't know exactly how this works. My library expects all file uploads as multipart/form-data. The field name is xml. It should be fine however you upload the file.)
+	204	Success
+	400	Upload failed or you did not send file id
+	422	Server could not parse your xml
+	409	You are not working on this file
+
+Abandon a file: POST request to web server with user, password, file, and action=quit
+	204	Success
+	400	You did not send file id
+	409	You are not working on this file
+
+Declare a file too hard: POST request to web server with user, password, file, and action=hard
+	204	Success
+	400	You did not send file id
+	409	You are not working on this file
+
+Declare a file as needing to be rescanned: POST request to web server with user, password, file, action=bad
+	204	Success
+	400	You did not send file id
+	409	You are not working on this file
+
+Undo a file action (completion, too hard, or needs rescan): POST request to web server with user, password, file, and action=undo
+	200	Success. Web server is sending xml. (The server can only send back your xml if you've submitted it. 'Too hard' and 'needs rescan' do not send xml, so you get the default xml)
+	400	You did not send file id
+	409	You have never submitted anything for this file.
+	410	Changes to this file have already been finalized.
+	423	Someone else is editing this file at the moment. (Try again later).
+	429	You are already working on too many files. (Close one of your others and try again)
